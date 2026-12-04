@@ -16,7 +16,7 @@ and use AI coding agents as part of my daily engineering workflow.
   <img src="https://img.shields.io/badge/OrientDB-graph%20database-F26B1D" alt="OrientDB">
 </p>
 
-**Backend:** Java · Spring Boot · Spring Security · Hibernate/JPA · JUnit  
+**Backend:** Java · Spring Boot · Spring Security · Google Guice · Hibernate/JPA · JUnit  
 **Data:** PostgreSQL · OrientDB (graph database)  
 **Frontend:** Angular · Vue · HTML/CSS  
 **Cloud & delivery:** AWS · Docker · Docker Compose · CI/CD  
