@@ -12,10 +12,12 @@ and use AI coding agents as part of my daily engineering workflow.
 ## 🧰 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,aws,angular,typescript,git,idea" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,aws,angular,typescript,git,idea" alt="Tech stack"><br>
+  <img src="https://img.shields.io/badge/OrientDB-graph%20database-F26B1D" alt="OrientDB">
 </p>
 
-**Backend:** Java · Spring Boot · Spring Security · Hibernate/JPA · PostgreSQL · JUnit  
+**Backend:** Java · Spring Boot · Spring Security · Hibernate/JPA · JUnit  
+**Data:** PostgreSQL · OrientDB (graph database)  
 **Frontend:** Angular · Vue · HTML/CSS  
 **Cloud & delivery:** AWS · Docker · Docker Compose · CI/CD  
 **Identity & access:** SAML · OAuth 2.0 · OpenID Connect · SCIM
