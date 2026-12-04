@@ -29,8 +29,6 @@ like fast junior teammates: I define the task, break it down, review every chang
 - Reusable agent skills and project instructions to make results repeatable
 - Interested in agent tooling: skills, plugins and workflows that make agents reliable in real projects
 
-*A public showcase project on this topic is coming soon.*
-
 ## 🚀 Selected projects
 
 | Project | What it is | Stack |
